@@ -1,7 +1,7 @@
 {
- "version": "1.7.5",
- "sha256": "6597fb496ee46e0cff0a4eb7e798ed479eaf6bb43e87b3d1de6ab1a31477f759",
- "notes": "Botao Mosaico/Disparo, troca de tela sem ficar branco e gatilho prioritario",
+ "version": "1.7.6",
+ "sha256": "e10c84a96a736fdf8f86e062cc380a1eb21a4d767857282084cf74afb6a1f19b",
+ "notes": "Atualizador 100% nativo macOS sem python3 nem ferramentas de desenvolvedor",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.5/MosaicoZap-1.7.5.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.6/MosaicoZap-1.7.6.zip"
 }
