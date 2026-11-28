@@ -1,7 +1,7 @@
 {
- "version": "1.7.6",
- "sha256": "e10c84a96a736fdf8f86e062cc380a1eb21a4d767857282084cf74afb6a1f19b",
- "notes": "Atualizador 100% nativo macOS sem python3 nem ferramentas de desenvolvedor",
+ "version": "1.7.7",
+ "sha256": "01cf1034ee51baffb038af355067427a7a37bf7468220f0104e62aeb7af4e666",
+ "notes": "Passa o mesmo contato pro proximo chip se um estiver deslogado e desliga pre-carregamento oculto",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.6/MosaicoZap-1.7.6.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.7/MosaicoZap-1.7.7.zip"
 }
