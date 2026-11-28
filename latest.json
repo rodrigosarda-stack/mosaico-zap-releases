@@ -1,0 +1,7 @@
+{
+ "version": "1.7.4",
+ "sha256": "d90a621ed0eaf0c115defd7e7e09535d8b3dd7fe8030b946441c758f2bacc4cf",
+ "notes": "Atualizador automatico blindado (60s sem cache, destrava AppTranslocation e atualiza todas as copias)",
+ "urgent": true,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.4/MosaicoZap-1.7.4.zip"
+}
