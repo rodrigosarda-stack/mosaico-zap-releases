@@ -1,7 +1,7 @@
 {
- "version": "1.7.7",
- "sha256": "01cf1034ee51baffb038af355067427a7a37bf7468220f0104e62aeb7af4e666",
- "notes": "Passa o mesmo contato pro proximo chip se um estiver deslogado e desliga pre-carregamento oculto",
+ "version": "1.7.8",
+ "sha256": "d4aad97cd47b5cc424d76870bbcc9713bd37d38ea83c2c710f6d77b0adbbbfc9",
+ "notes": "Disparo humano sem /send (digitacao letra por letra + clique variado), isolamento Forma C e colar lista de proxies em lote",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.7/MosaicoZap-1.7.7.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.8/MosaicoZap-1.7.8.zip"
 }
