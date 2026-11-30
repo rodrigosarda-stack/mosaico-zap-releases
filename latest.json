@@ -1,7 +1,7 @@
 {
- "version": "1.7.8",
- "sha256": "d4aad97cd47b5cc424d76870bbcc9713bd37d38ea83c2c710f6d77b0adbbbfc9",
- "notes": "Disparo humano sem /send (digitacao letra por letra + clique variado), isolamento Forma C e colar lista de proxies em lote",
+ "version": "1.7.9",
+ "sha256": "9ac6625adefb2cd063dd51c2b0ac31fd726527cca5e208bfdccebe97020b3442",
+ "notes": "Modo V1 Manual + Gravador Silencioso e fim do falso Sem WhatsApp",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.8/MosaicoZap-1.7.8.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.9/MosaicoZap-1.7.9.zip"
 }
