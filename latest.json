@@ -1,7 +1,7 @@
 {
- "version": "1.7.14",
- "sha256": "753318b4ed345e0771e4b1316d290fc8b57edc8f9b79cd58e069f886ad56f6ec",
- "notes": "Digitar numero puxa seu 4G/IP fixo automaticamente + tela em branco se conectar celular errado",
+ "version": "1.7.15",
+ "sha256": "968a81fe0279515bd89dc9535a815ba3a9059e14f120fe384697237665c691e0",
+ "notes": "Chip errado desconecta automatico do WhatsApp Web e mostra qual numero certo",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.14/MosaicoZap-1.7.14.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.15/MosaicoZap-1.7.15.zip"
 }
