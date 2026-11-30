@@ -1,7 +1,7 @@
 {
- "version": "1.7.10",
- "sha256": "3d8e84808518fdf8017a92e7c5003f14496b398695fa3cab1c1a35699b6b9347",
- "notes": "Deteccao automatica no Enviar da medica sem botao extra de confirmar",
+ "version": "1.7.11",
+ "sha256": "b4eea163d4edd8a9f1c041c90ee4c5ead0047584194a0ba5ce38ea81535233df",
+ "notes": "Trava copia da frase, intervalo 25min p/ 50 numeros e trava anti-Wi-Fi local",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.10/MosaicoZap-1.7.10.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.11/MosaicoZap-1.7.11.zip"
 }
