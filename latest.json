@@ -1,7 +1,7 @@
 {
- "version": "1.7.9",
- "sha256": "9ac6625adefb2cd063dd51c2b0ac31fd726527cca5e208bfdccebe97020b3442",
- "notes": "Modo V1 Manual + Gravador Silencioso e fim do falso Sem WhatsApp",
+ "version": "1.7.10",
+ "sha256": "3d8e84808518fdf8017a92e7c5003f14496b398695fa3cab1c1a35699b6b9347",
+ "notes": "Deteccao automatica no Enviar da medica sem botao extra de confirmar",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.9/MosaicoZap-1.7.9.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.10/MosaicoZap-1.7.10.zip"
 }
