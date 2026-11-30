@@ -1,0 +1,7 @@
+{
+ "version": "1.7.15.1",
+ "sha256": "dc666d19bf754dbd272361191c28b40b9b5663a66e48ac8c173e75deaf59a43b",
+ "notes": "Canal Staging isolado para testes paralelos da V2",
+ "urgent": true,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.1/MosaicoZapStaging-1.7.15.1.zip"
+}
