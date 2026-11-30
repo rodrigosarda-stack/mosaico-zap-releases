@@ -1,7 +1,7 @@
 {
- "version": "1.7.11",
- "sha256": "b4eea163d4edd8a9f1c041c90ee4c5ead0047584194a0ba5ce38ea81535233df",
- "notes": "Trava copia da frase, intervalo 25min p/ 50 numeros e trava anti-Wi-Fi local",
+ "version": "1.7.12",
+ "sha256": "af34d48e26a657cda12e52643e58a43b8a2f9b50197e525d2ed6a204178c984f",
+ "notes": "Pareamento automatico dos 10 IPs fixos via servidor Hunter autenticado",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.11/MosaicoZap-1.7.11.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.12/MosaicoZap-1.7.12.zip"
 }
