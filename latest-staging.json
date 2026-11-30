@@ -1,20 +1,21 @@
 {
- "version": "1.7.15.2",
- "sha256": "1b3a9763a39cdc5427934f22ca417f86a35c2f2e4d9f65319222547ba741c71f",
- "notes": "Painel lateral O que testar + botao Subir pro Oficial em 2 cliques",
+ "version": "1.7.15.3",
+ "sha256": "d91fbfacd39cd99e5c4c6dbb142fa62439d924e1ea06ab21dcb0737936e3f785",
+ "notes": "Modo Torre Travada: trava o Mac Mini em tela cheia só no Modo Disparo com PIN Admin",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.2/MosaicoZapStaging-1.7.15.2.zip",
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.3/MosaicoZapStaging-1.7.15.3.zip",
  "checklist": [
-  "Conferir se o selo STAGING e o painel lateral abrem no app",
-  "Marcar um item do checklist e confirmar se fica salvo",
-  "Conferir se aparece o botao Subir v1.7.15.2 pro Oficial no painel"
+  "Clicar Travar Torre no topo e criar um PIN de 4+ dígitos",
+  "Confirmar que Dock, barra da Apple, Cmd+Tab, Cmd+Q e grade de Zaps sumiram",
+  "Destravar no cadeado Admin com o PIN e confirmar volta normal",
+  "Fechar o app travado e abrir de novo para confirmar que já nasce travado"
  ],
  "candidato_oficial": {
-  "version": "1.7.15.2",
-  "tag": "staging-v1.7.15.2",
-  "sha256": "f762e44150c93d6fca540ed6fc5176724cd17cd526e8fb22252b6f72f108bb98",
-  "notes": "Painel lateral O que testar + botao Subir pro Oficial em 2 cliques",
+  "version": "1.7.15.3",
+  "tag": "staging-v1.7.15.3",
+  "sha256": "ce843f5901f48f8c8b9deb7be9afa42ef79c700a34971d80fe7da79ced859445",
+  "notes": "Modo Torre Travada: trava o Mac Mini em tela cheia só no Modo Disparo com PIN Admin",
   "urgent": true,
-  "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.2/MosaicoZap-1.7.15.2.zip"
+  "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.3/MosaicoZap-1.7.15.3.zip"
  }
 }
