@@ -1,7 +1,20 @@
 {
- "version": "1.7.15.1",
- "sha256": "dc666d19bf754dbd272361191c28b40b9b5663a66e48ac8c173e75deaf59a43b",
- "notes": "Canal Staging isolado para testes paralelos da V2",
+ "version": "1.7.15.2",
+ "sha256": "1b3a9763a39cdc5427934f22ca417f86a35c2f2e4d9f65319222547ba741c71f",
+ "notes": "Painel lateral O que testar + botao Subir pro Oficial em 2 cliques",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.1/MosaicoZapStaging-1.7.15.1.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.2/MosaicoZapStaging-1.7.15.2.zip",
+ "checklist": [
+  "Conferir se o selo STAGING e o painel lateral abrem no app",
+  "Marcar um item do checklist e confirmar se fica salvo",
+  "Conferir se aparece o botao Subir v1.7.15.2 pro Oficial no painel"
+ ],
+ "candidato_oficial": {
+  "version": "1.7.15.2",
+  "tag": "staging-v1.7.15.2",
+  "sha256": "f762e44150c93d6fca540ed6fc5176724cd17cd526e8fb22252b6f72f108bb98",
+  "notes": "Painel lateral O que testar + botao Subir pro Oficial em 2 cliques",
+  "urgent": true,
+  "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/staging-v1.7.15.2/MosaicoZap-1.7.15.2.zip"
+ }
 }
