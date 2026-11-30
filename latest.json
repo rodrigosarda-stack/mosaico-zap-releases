@@ -1,7 +1,7 @@
 {
- "version": "1.7.12",
- "sha256": "af34d48e26a657cda12e52643e58a43b8a2f9b50197e525d2ed6a204178c984f",
- "notes": "Pareamento automatico dos 10 IPs fixos via servidor Hunter autenticado",
+ "version": "1.7.13",
+ "sha256": "e235ba1ae5137be8e5ed3a9edb3c4e2156a3ed7d70d71fbb1d9232b788afcb92",
+ "notes": "Trava de numero completo antes do QR, bloqueio anti-chip-errado e logs completos para o Hunter",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.12/MosaicoZap-1.7.12.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.13/MosaicoZap-1.7.13.zip"
 }
