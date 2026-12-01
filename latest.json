@@ -1,7 +1,7 @@
 {
- "version": "1.7.15.3",
- "sha256": "359f15656a7238d56408fdcce21b972155895300c97dd2f54e29c0ac97d014d0",
- "notes": "Modo Torre Travada: trava o Mac Mini em tela cheia só no Modo Disparo com PIN Admin",
+ "version": "1.7.15.4",
+ "sha256": "d61cb0555c4bb407514e252061d610d1b67b0f7bf35ef10877ea4e8319ec49db",
+ "notes": "Permite múltiplos testes seguidos com o mesmo telefone na fila (teste_*)",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.15.3/MosaicoZap-1.7.15.3.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.15.4/MosaicoZap-1.7.15.4.zip"
 }
