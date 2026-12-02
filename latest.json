@@ -1,7 +1,7 @@
 {
- "version": "1.7.15.5",
- "sha256": "dc008be76c029077e99bdbcbebe504f34557e769c1eef9f5802e0495135cb9f2",
- "notes": "Opção 2: pausa com cronômetro entre cada disparo (45s padrão) e status ao vivo dos chips na barra",
- "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.15.5/MosaicoZap-1.7.15.5.zip"
+ "version": "1.7.15.6",
+ "sha256": "7668b45fba7bb9938aebf4ac1e3115a69b4ed288beab506ecf818bd40d5f9480",
+ "notes": "Tela livre para apagar sem hibernar o Mac Mini à noite e sábado",
+ "urgent": false,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.15.6/MosaicoZap-1.7.15.6.zip"
 }
