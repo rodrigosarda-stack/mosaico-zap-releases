@@ -1,7 +1,7 @@
 {
- "version": "1.7.16.0",
- "sha256": "863810de9b1f4cbde5306d6e36d729027115eca21932579ab8972810c94b0bb2",
- "notes": "Motor humano continuo, trava anti-corte e parametros ao vivo",
+ "version": "1.7.16.1",
+ "sha256": "700aef47ac957cf6f2aeda63d5f3fe46c7c2dda66493e718cd1421f6e2345797",
+ "notes": "Cofre criptografado unico para senhas de proxy (fim definitivo dos popups do Chaveiro ao atualizar)",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.16.0/MosaicoZap-1.7.16.0.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.16.1/MosaicoZap-1.7.16.1.zip"
 }
