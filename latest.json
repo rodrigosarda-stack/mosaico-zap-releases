@@ -1,7 +1,7 @@
 {
- "version": "1.7.18.0",
- "sha256": "bceac53c3c3df92042ef57dbe2be41ae070c3cf7df914e993cd76c66ea3a041a",
- "notes": "Quebra inteligente por ideias curtas, jatos de palavras com respiro, pausa de raciocinio no meio da frase, velocidade 2D QWERTY + acentos e erro humano ocasional corrigido no Backspace",
+ "version": "1.7.19.0",
+ "sha256": "d3c5fac599d1052d7b25c5955aac2fd67fd8b967a731b30721e250275016e982",
+ "notes": "Zero digitacao no escuro (conversa real na tela + host 1280x800 anexado), curva humana Log-Normal com embalo de silabas e pausas apenas em fronteiras reais de pensamento",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.18.0/MosaicoZap-1.7.18.0.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.19.0/MosaicoZap-1.7.19.0.zip"
 }
