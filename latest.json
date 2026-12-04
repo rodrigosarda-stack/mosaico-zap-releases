@@ -1,7 +1,7 @@
 {
- "version": "1.7.19.1",
- "sha256": "f5dd0efa8e840e67f630285518a3a23a475c26f9bacadf0ac5f416460ae41e6b",
- "notes": "Auditoria 1.7.19.1: folego conectado ao painel, janela ativa no atendimento ocioso, virgula sem pausa dupla e pausas longas apenas em fronteira de oracao",
+ "version": "1.7.20.0",
+ "sha256": "23c11bc453e987e2bf6d2bc3f1221c607c2ee142e52e4e9bb02187cf3392376a",
+ "notes": "Auditoria 441 completa: blindagem de fila, emojis, conflitos em tempo real e identidade segura por chip",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.19.1/MosaicoZap-1.7.19.1.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.20.0/MosaicoZap-1.7.20.0.zip"
 }
