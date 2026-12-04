@@ -1,7 +1,7 @@
 {
- "version": "1.7.17.0",
- "sha256": "c8e5424241394c8654a3ede31f2d92cced38f0838266e5abec57d99956bec602",
- "notes": "Cartucheira fixa com giro variável, expediente noturno/matinal desencontrado, cadeira quente 30 min e aplicador automático de Perfil no WhatsApp Web",
+ "version": "1.7.18.0",
+ "sha256": "bceac53c3c3df92042ef57dbe2be41ae070c3cf7df914e993cd76c66ea3a041a",
+ "notes": "Quebra inteligente por ideias curtas, jatos de palavras com respiro, pausa de raciocinio no meio da frase, velocidade 2D QWERTY + acentos e erro humano ocasional corrigido no Backspace",
  "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.17.0/MosaicoZap-1.7.17.0.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.18.0/MosaicoZap-1.7.18.0.zip"
 }
