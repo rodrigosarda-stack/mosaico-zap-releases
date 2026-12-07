@@ -1,7 +1,7 @@
 {
- "version": "1.7.21.0",
- "sha256": "474a301a986696cfeabd4ccc3bea60d15c4246f6c72281cc7663d207df7ada6d",
- "notes": "Prova real de foto de perfil no WhatsApp Web antes de confirmar aplicacao",
- "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.21.0/MosaicoZap-1.7.21.0.zip"
+ "version": "1.7.22.0",
+ "sha256": "6acb28537974b7043602880e66ff5491a1520b659ad446c357e39fe805d1d900",
+ "notes": "Aplicador de perfil 2026 (gaveta sem foto, Sobre, modal de recorte e diagnostico DOM)",
+ "urgent": false,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.0/MosaicoZap-1.7.22.0.zip"
 }
