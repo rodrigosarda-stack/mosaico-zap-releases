@@ -1,7 +1,7 @@
 {
- "version": "1.7.22.0",
- "sha256": "6acb28537974b7043602880e66ff5491a1520b659ad446c357e39fe805d1d900",
- "notes": "Aplicador de perfil 2026 (gaveta sem foto, Sobre, modal de recorte e diagnostico DOM)",
+ "version": "1.7.22.1",
+ "sha256": "cb46413384cf3c063743a49347f5a17dddf26ac7a6a254e0fb3bede653932d6d",
+ "notes": "Fix injetarTarefaPerfil com retry se webview carregando + espera #pane-side por relogio real + diagnostico em timeout",
  "urgent": false,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.0/MosaicoZap-1.7.22.0.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.1/MosaicoZap-1.7.22.1.zip"
 }
