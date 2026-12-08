@@ -1,7 +1,7 @@
 {
- "version": "1.7.22.3",
- "sha256": "eaf8d816d7455946b98dc687677a099e7ee2ac94d6bd4975a0000ffc3a583a34",
- "notes": "Perfil roda em 1280x800 @ 100% no backgroundHostView (fim do corte em celula 823x287) + scrollIntoView + wake de janela minimizada/oculta + auto-recriacao WebContent travado + nao queima tentativas com tela dormindo/bloqueada",
+ "version": "1.7.22.4",
+ "sha256": "b723ec17e186c2865e2444b441113d95338a533a78dba47b9f3c8f8a68484187",
+ "notes": "Monitor descansa apagado normalmente e o Mosaico Zap acorda a tela so durante a troca de perfil (IOPMAssertionDeclareUserActivity + liberacao imediata ao terminar); pausa sem gastar tentativas apenas se travado na senha",
  "urgent": false,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.3/MosaicoZap-1.7.22.3.zip"
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.4/MosaicoZap-1.7.22.4.zip"
 }
