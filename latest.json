@@ -1,7 +1,7 @@
 {
- "version": "1.7.22.1",
- "sha256": "cb46413384cf3c063743a49347f5a17dddf26ac7a6a254e0fb3bede653932d6d",
- "notes": "Fix injetarTarefaPerfil com retry se webview carregando + espera #pane-side por relogio real + diagnostico em timeout",
- "urgent": false,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.1/MosaicoZap-1.7.22.1.zip"
+ "version": "1.7.22.2",
+ "sha256": "f743b33506046c6c20a08825d9acf8509a7a32fc6aa0cdbfd7cad4fe5c6c81e8",
+ "notes": "Timeout rigido de 4s no diagnostico de perfil (destrava PonteHunter) + retry com timeout de 6s na injecao + telemetria nativa de WebView/navegacao",
+ "urgent": true,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.2/MosaicoZap-1.7.22.2.zip"
 }
