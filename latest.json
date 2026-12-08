@@ -1,7 +1,7 @@
 {
- "version": "1.7.22.2",
- "sha256": "f743b33506046c6c20a08825d9acf8509a7a32fc6aa0cdbfd7cad4fe5c6c81e8",
- "notes": "Timeout rigido de 4s no diagnostico de perfil (destrava PonteHunter) + retry com timeout de 6s na injecao + telemetria nativa de WebView/navegacao",
- "urgent": true,
- "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.2/MosaicoZap-1.7.22.2.zip"
+ "version": "1.7.22.3",
+ "sha256": "eaf8d816d7455946b98dc687677a099e7ee2ac94d6bd4975a0000ffc3a583a34",
+ "notes": "Perfil roda em 1280x800 @ 100% no backgroundHostView (fim do corte em celula 823x287) + scrollIntoView + wake de janela minimizada/oculta + auto-recriacao WebContent travado + nao queima tentativas com tela dormindo/bloqueada",
+ "urgent": false,
+ "url": "https://github.com/rodrigosarda-stack/mosaico-zap-releases/releases/download/v1.7.22.3/MosaicoZap-1.7.22.3.zip"
 }
